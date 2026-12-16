@@ -1,0 +1,405 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Aurelia Fine Dining – Experience exceptional food, elegant ambience and unforgettable dining.">
+
+    <title>Aurelia | Luxury Fine Dining</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+        <a href="#home" class="logo">
+            AURELIA<span>.</span>
+            <small>FINE DINING</small>
+        </a>
+
+        <button class="menu-toggle" id="menuToggle"
+                aria-label="Open navigation" aria-expanded="false">
+            ☰
+        </button>
+
+        <nav class="nav-links" id="navLinks">
+            <a href="#home">Home</a>
+            <a href="#about">Our Story</a>
+            <a href="#menu">Menu</a>
+            <a href="#reviews">Reviews</a>
+            <a href="#contact">Contact</a>
+            <a href="#reservation" class="nav-btn">Reserve a Table</a>
+        </nav>
+    </header>
+
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+            <p class="eyebrow">WELCOME TO AURELIA</p>
+
+            <h1>
+                A Taste of<br>
+                <span>Luxury & Elegance</span>
+            </h1>
+
+            <p class="hero-description">
+                Discover extraordinary flavours, crafted with
+                passion and served with timeless elegance.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#menu" class="gold-btn">Explore Menu</a>
+                <a href="#reservation" class="outline-btn">
+                    Book a Table
+                </a>
+            </div>
+        </div>
+
+        <div class="hero-bottom">
+            <span>EXCEPTIONAL FOOD</span>
+            <span>TIMELESS AMBIENCE</span>
+            <span>UNFORGETTABLE MOMENTS</span>
+        </div>
+
+    </section>
+
+
+    <!-- ABOUT SECTION -->
+    <section class="about section-padding" id="about">
+
+        <div class="about-image">
+            <img
+                src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1000&q=85"
+                alt="Elegant restaurant interior">
+        </div>
+
+        <div class="about-content">
+            <p class="eyebrow">OUR STORY</p>
+
+            <h2>
+                Where Every Meal<br>
+                Becomes a <span>Memory</span>
+            </h2>
+
+            <p>
+                At Aurelia, dining is more than just food.
+                It is an experience created through exceptional
+                ingredients, creative cooking and warm hospitality.
+            </p>
+
+            <p>
+                Every dish tells a story. Every moment is designed
+                to make you feel special.
+            </p>
+
+            <a href="#menu" class="text-link">
+                Discover Our Menu →
+            </a>
+        </div>
+
+    </section>
+
+
+    <!-- SPECIALITY SECTION -->
+    <section class="speciality section-padding">
+
+        <p class="eyebrow">THE AURELIA EXPERIENCE</p>
+
+        <h2>Crafted With <span>Passion</span></h2>
+
+        <div class="speciality-grid">
+
+            <div class="speciality-card">
+                <div class="speciality-icon">✦</div>
+                <h3>Premium Ingredients</h3>
+                <p>Carefully selected ingredients for unforgettable flavours.</p>
+            </div>
+
+            <div class="speciality-card">
+                <div class="speciality-icon">♨</div>
+                <h3>Expert Chefs</h3>
+                <p>Creative dishes prepared with passion and precision.</p>
+            </div>
+
+            <div class="speciality-card">
+                <div class="speciality-icon">◇</div>
+                <h3>Elegant Ambience</h3>
+                <p>A beautiful atmosphere for your special occasions.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- MENU SECTION -->
+    <section class="menu-section section-padding" id="menu">
+
+        <p class="eyebrow">OUR SIGNATURE COLLECTION</p>
+
+        <h2>Discover Our <span>Menu</span></h2>
+
+        <p class="section-description">
+            A selection of delightful creations made for you.
+        </p>
+
+        <div class="menu-filters">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="starter">Starters</button>
+            <button class="filter-btn" data-filter="main">Main Course</button>
+            <button class="filter-btn" data-filter="dessert">Desserts</button>
+        </div>
+
+        <div class="menu-grid">
+
+            <article class="food-card" data-category="starter">
+                <img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=700&q=80"
+                     alt="Fresh gourmet salad">
+                <div class="food-info">
+                    <div class="food-heading">
+                        <h3>Garden Fresh Salad</h3>
+                        <span>₹249</span>
+                    </div>
+                    <p>Fresh greens with our signature dressing.</p>
+                </div>
+            </article>
+
+            <article class="food-card" data-category="starter">
+                <img src="https://images.unsplash.com/photo-1541529086526-db283c563270?auto=format&fit=crop&w=700&q=80"
+                     alt="Gourmet starter">
+                <div class="food-info">
+                    <div class="food-heading">
+                        <h3>Signature Bruschetta</h3>
+                        <span>₹299</span>
+                    </div>
+                    <p>Toasted bread with fresh toppings.</p>
+                </div>
+            </article>
+
+            <article class="food-card" data-category="main">
+                <img src="https://images.unsplash.com/photo-1546549032-9571cd6b27df?auto=format&fit=crop&w=700&q=80"
+                     alt="Pasta dish">
+                <div class="food-info">
+                    <div class="food-heading">
+                        <h3>Creamy Alfredo Pasta</h3>
+                        <span>₹449</span>
+                    </div>
+                    <p>Rich creamy sauce with perfectly cooked pasta.</p>
+                </div>
+            </article>
+
+            <article class="food-card" data-category="main">
+                <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=700&q=80"
+                     alt="Italian pizza">
+                <div class="food-info">
+                    <div class="food-heading">
+                        <h3>Classic Italian Pizza</h3>
+                        <span>₹499</span>
+                    </div>
+                    <p>Fresh toppings with a golden crispy crust.</p>
+                </div>
+            </article>
+
+            <article class="food-card" data-category="dessert">
+                <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=700&q=80"
+                     alt="Chocolate cake">
+                <div class="food-info">
+                    <div class="food-heading">
+                        <h3>Chocolate Delight</h3>
+                        <span>₹279</span>
+                    </div>
+                    <p>Decadent chocolate cake for sweet moments.</p>
+                </div>
+            </article>
+
+            <article class="food-card" data-category="dessert">
+                <img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&w=700&q=80"
+                     alt="Ice cream dessert">
+                <div class="food-info">
+                    <div class="food-heading">
+                        <h3>Golden Vanilla Sundae</h3>
+                        <span>₹199</span>
+                    </div>
+                    <p>Creamy vanilla ice cream with delicious toppings.</p>
+                </div>
+            </article>
+
+        </div>
+
+    </section>
+
+
+    <!-- QUOTE BANNER -->
+    <section class="quote-banner">
+        <p class="eyebrow">A MOMENT AT AURELIA</p>
+        <h2>Good Food. Great Company.<br><span>Beautiful Memories.</span></h2>
+        <a href="#reservation" class="gold-btn">Experience Aurelia</a>
+    </section>
+
+
+    <!-- REVIEWS -->
+    <section class="reviews section-padding" id="reviews">
+
+        <p class="eyebrow">KIND WORDS</p>
+        <h2>Guest <span>Experiences</span></h2>
+
+        <div class="review-grid">
+
+            <div class="review-card">
+                <div class="stars">★★★★★</div>
+                <p>"Beautiful ambience and amazing food.
+                   A wonderful dining experience."</p>
+                <h3>Priya S.</h3>
+                <small>Guest</small>
+            </div>
+
+            <div class="review-card">
+                <div class="stars">★★★★★</div>
+                <p>"The presentation, service and atmosphere
+                   were simply exceptional."</p>
+                <h3>Arjun K.</h3>
+                <small>Guest</small>
+            </div>
+
+            <div class="review-card">
+                <div class="stars">★★★★★</div>
+                <p>"A lovely place for special occasions.
+                   Definitely worth visiting."</p>
+                <h3>Meera R.</h3>
+                <small>Guest</small>
+            </div>
+
+        </div>
+
+        <p class="demo-note">Sample testimonials for this demonstration website.</p>
+
+    </section>
+
+
+    <!-- RESERVATION -->
+    <section class="reservation section-padding" id="reservation">
+
+        <div class="reservation-info">
+            <p class="eyebrow">YOUR TABLE AWAITS</p>
+
+            <h2>Make Your<br><span>Reservation</span></h2>
+
+            <p>
+                Plan a beautiful dining experience.
+                Send us your booking details through WhatsApp.
+            </p>
+
+            <div class="reservation-detail">
+                <span>✦</span>
+                <div>
+                    <h3>Opening Hours</h3>
+                    <p>Monday – Sunday: 11 AM – 11 PM</p>
+                </div>
+            </div>
+
+            <div class="reservation-detail">
+                <span>✦</span>
+                <div>
+                    <h3>Dining Experience</h3>
+                    <p>Lunch, Dinner & Special Occasions</p>
+                </div>
+            </div>
+        </div>
+
+
+        <form class="booking-form" id="bookingForm">
+
+            <h3>Book Your Table</h3>
+
+            <label for="guestName">Your Name</label>
+            <input type="text" id="guestName"
+                   placeholder="Enter your name" required>
+
+            <label for="guestDate">Date</label>
+            <input type="date" id="guestDate" required>
+
+            <label for="guestTime">Time</label>
+            <input type="time" id="guestTime" required>
+
+            <label for="guestCount">Number of Guests</label>
+            <select id="guestCount" required>
+                <option value="">Select guests</option>
+                <option value="1">1 Guest</option>
+                <option value="2">2 Guests</option>
+                <option value="3">3 Guests</option>
+                <option value="4">4 Guests</option>
+                <option value="5">5 Guests</option>
+                <option value="6">6 Guests</option>
+                <option value="7+">7+ Guests</option>
+            </select>
+
+            <button type="submit" class="gold-btn booking-btn">
+                Send Booking Request →
+            </button>
+
+            <p class="form-note">
+                Your booking request will open in WhatsApp.
+            </p>
+
+        </form>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer id="contact">
+
+        <div class="footer-content">
+
+            <div class="footer-brand">
+                <a href="#home" class="logo">
+                    AURELIA<span>.</span>
+                    <small>FINE DINING</small>
+                </a>
+
+                <p>
+                    Creating unforgettable dining experiences
+                    through exceptional flavours and hospitality.
+                </p>
+            </div>
+
+            <div class="footer-column">
+                <h3>Explore</h3>
+                <a href="#home">Home</a>
+                <a href="#about">Our Story</a>
+                <a href="#menu">Menu</a>
+                <a href="#reviews">Reviews</a>
+            </div>
+
+            <div class="footer-column">
+                <h3>Contact</h3>
+                <p>Location: Chennai, India</p>
+                <p>Phone: +91 9876543210</p>
+                <p>Email: aureliarestaurant@gmail.com</p>
+            </div>
+
+        </div>
+
+        <div class="copyright">
+            © <span id="year"></span> Aurelia Fine Dining.
+            All rights reserved.
+        </div>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
