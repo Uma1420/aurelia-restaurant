@@ -20,7 +20,13 @@ https://uma1420.github.io/aurelia-restaurant/
 - JavaScript
 
 ## Project Screenshots
-Screenshots of the Home, Menu, and Reservation sections will be added here.
+### Home Page
+![Home Page](homepage.png)
 
+### Menu Page
+![Menu Page](menu.png)
+
+### Reservation Page
+![Reservation Page](reservation.png)
 ## Developer
 Created as a web design portfolio project.
